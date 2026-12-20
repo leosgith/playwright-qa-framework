@@ -27,6 +27,8 @@ built as a public portfolio project.
 - **Test data** — demo users centralized in `data/users.ts`
 - **Config** — `playwright.config.ts`: separate `chromium` (UI) and `api`
   projects, traces/screenshots/video on failure, retries in CI
+- **CI** — GitHub Actions runs typecheck + full suite on push/PR and uploads
+  the HTML report as an artifact
 
 ## Run it
 
@@ -43,7 +45,6 @@ Environment overrides: `BASE_URL` (UI target), `API_URL` (API target).
 
 ## Roadmap
 
-- [ ] GitHub Actions CI
 - [ ] Cross-browser projects (Firefox, WebKit)
 - [ ] Visual regression snapshots
 - [ ] Accessibility checks with axe
